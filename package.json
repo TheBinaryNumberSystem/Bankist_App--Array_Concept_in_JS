@@ -1,0 +1,10 @@
+{
+  "name": "bankist-app-array-concept-in-js",
+  "version": "1.0.0",
+  "description": "Bankist App 1.0 static web app served locally",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
